@@ -1,0 +1,6 @@
+token.txt
+*.db
+*.save
+__pycache__/
+*.pyc
+.env
